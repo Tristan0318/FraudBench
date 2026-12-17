@@ -15,20 +15,20 @@
 
 <p align="center">
   <a href="https://tristan0318.github.io/">Xinyu Yan</a><sup>1,2</sup>,
-  <a href="https://openreview.net/profile?id=~Boyang_Chen6">Boyang Chen</a><sup>1</sup>,
+  <a href="https://scholar.google.com/citations?user=hPxEV30AAAAJ">Boyang Chen</a><sup>1</sup>,
   <a href="https://jiamingzhang94.github.io/">Jiaming Zhang</a><sup>1</sup>,
-  <a href="https://scholar.google.com/citations?user=7YsN6lMAAAAJ">Tiantong Wu</a><sup>1,2</sup>,
+  <a href="https://sites.google.com/view/ttwu">Tiantong Wu</a><sup>1,2</sup>,
   <a href="https://bryanhx.github.io/">Hong Xi Tae</a><sup>1</sup>,<br>
   <a href="https://yuronghaoa.github.io/yuronghaoA/">Yurong Hao</a><sup>1</sup>,
-  <a href="https://scholar.google.com/citations?user=hqLGERIAAAAJ">Yachun Mi</a><sup>1</sup>,
-  <a href="https://openreview.net/profile?id=~Tiantong_Wang1">Tiantong Wang</a><sup>1,2</sup>,
+  <a href="https://www.aminer.cn/profile/66310d311d157a865632d52f">Yachun Mi</a><sup>1</sup>,
+  <a href="https://tiantongwang001.github.io">Tiantong Wang</a><sup>1,2</sup>,
   <a href="https://openreview.net/profile?id=~Yichen_He5">Yichen He</a><sup>1</sup>,
   <a href="https://elainezhao92.github.io/">Yilei Zhao</a><sup>1</sup>,<br>
   <a href="https://openreview.net/profile?id=~Lei_Xiao7">Lei Xiao</a><sup>3</sup>,
-  <a href="https://scholar.google.com/citations?user=EQDfV9cAAAAJ">Longtao Huang</a><sup>3</sup>,
-  <a href="https://scholar.google.com/citations?user=K2CHjf0AAAAJ">Pengjun Xie</a><sup>3</sup>,
-  <a href="https://scholar.google.com/citations?user=yXeVDeoAAAAJ">Wei Liu</a><sup>3</sup>,
-  <a href="https://sites.google.com/view/wyb/people">Wei Yang Bryan Lim</a><sup>1</sup>
+  <a href="https://openreview.net/profile?id=~Longtao_Huang2">Longtao Huang</a><sup>3</sup>,
+  <a href="https://openreview.net/profile?id=~Pengjun_Xie2">Pengjun Xie</a><sup>3</sup>,
+  <a href="https://openreview.net/profile?id=~Wei_Liu83">Wei Liu</a><sup>3</sup>,
+  <a href="https://dr.ntu.edu.sg/entities/person/Lim-Wei-Yang-Bryan">Wei Yang Bryan Lim</a><sup>1</sup>
 </p>
 
 <p align="center">
